@@ -54,7 +54,10 @@ Ik heb voorafgaand meerdere code editors uitgetest om te zien welke voor mij het
 
 PHPstorm vind ik een goed programma alleen zal ik zelf niet snel gebruiken. Wanneer je aan het werk bent met grote back-end projecten zal dit waarschijnlijk de beste optie zijn maar tot die tijd hou ik het liever bij een kleinschaligere, lightweight editor zoals VScode en Atom.
 
-To be honest, i didn't really notice that much of a difference between the two lightweight editors (Atom & VS code). I do prefer Visual Studio Code because I like the interface and the intergraded terminal better. Fun fact: VS code is made by Microsoft, Atom is made by Github. Github is bought by Microsoft???
+To be honest, i didn't really notice that much of a difference between the two lightweight editors (Atom & VS code). I do prefer Visual Studio Code because I like the interface and the intergraded terminal better. I also like that the settings screens are in JSON. The last thing what I like more about VS code then Atom is the plugin tab. It is easy to search, find and install your plugin, when using atom it is hard to find as beginner.
+Fun fact: VS code is made by Microsoft, Atom is made by Github. Github is bought by Microsoft???
+
+
 
 ## Recourses 
 Bellairs, R. (2019, 19 maart). What Is Lint Code? And Why Is Linting Important? Geraadpleegd van https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important#:%7E:text=Linting%20is%20the%20automated%20checking,for%20programmatic%20and%20stylistic%20errors.&text=A%20lint%20tool%20is%20a,for%20various%20programming%20languages%20today.
