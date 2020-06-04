@@ -54,10 +54,10 @@ There are several NPM packages that would be able to help me accomplish realizin
 
 With the MoSCoW-methode you can prioritize the things you have to do. There are 4 categories:
 
-**M - must haves: ** These demands are important and need to be in the project ASAP. 
-**S - should haves:** These demands are desirable and could be very usefull for the project.
-**C - could haves:** These demands are nice to have and will be intergraded if there is time left.
-**W - won't haves:** These demands will not make the project for now. Maybe in the future or with a follow-up project.
+**M - must haves: ** These demands are important and need to be in the project ASAP. <br>
+**S - should haves:** These demands are desirable and could be very usefull for the project.<br>
+**C - could haves:** These demands are nice to have and will be intergraded if there is time left.<br>
+**W - won't haves:** These demands will not make the project for now. Maybe in the future or with a follow-up project.<br>
 
 | Nodemon            | dev dependencies                                      | S |
 |--------------------|-------------------------------------------------------|---|
