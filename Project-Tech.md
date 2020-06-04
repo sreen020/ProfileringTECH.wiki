@@ -4,7 +4,7 @@
 
 Welke dating apps/websites ga ik onderzoeken en waarom deze?
 
-In Nederland zijn de 5 meest bezochte dating apps:
+In Nederland zijn de 3 meest bezochte dating apps:
 
 ## Parship
 Aantal leden: 450 000 | 13.000 per maand
