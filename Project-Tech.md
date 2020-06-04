@@ -27,4 +27,4 @@ Erg dure prijzen +- 50 euro per maand
 Slechte ondersteuning en support
 
 
-![](https://www.google.com/search?q=parship&rlz=1C5CHFA_enNL897&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj2o9nYjOjpAhUMyaQKHf5dAwwQ_AUoAXoECBMQAw&biw=1920&bih=946&dpr=1#imgrc=nGOGtKhZl0UkyM)
+![](https://cdn.shortpixel.ai/client/q_glossy,ret_img,w_700/https://www.datingsite-hogeropgeleiden.nl/wp-content/uploads/2020/01/parship-website.jpg)
