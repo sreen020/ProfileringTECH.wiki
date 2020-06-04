@@ -100,4 +100,3 @@ Lexa organiseert evenementen voor haar leden. Dit is een gemakkelijke manier om 
 Het design van Lexa vind ik erg simpel. Het lijkt wel op een school project die iemand even in elkaar heeft geflanst. Dit zou voor mij al een reden geven om een andere app te gebruiken. Ze gebruiken weinig kleur, veel grijs en wit, grote knoppen en soms te veel en soms te weinig tussen ruimte.
 
 ![](https://www.datingguru.nl/wp-content/uploads/daten-met-lexa.png)
-
