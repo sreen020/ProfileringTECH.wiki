@@ -6,7 +6,7 @@ Welke dating apps/websites ga ik onderzoeken en waarom deze?
 
 In Nederland zijn de 5 meest bezochte dating apps:
 
-**Parship**<br>
+## Parship
 Aantal leden: 450 000 | 13.000 per maand
 
 **Leeftijd** <br>
@@ -33,9 +33,6 @@ Parship focused zich op een duidelijke doelgroep (hoog opgeleide mensen). Hierdo
 Parship maakt gebruik van een modern / minimalistisch design met veel focus op fotografie. Zoals hierboven genoemd is, is 76% van de gebruikers boven de 30 jaar maar alsnog zijn alle foto’s van personen tussen de 24 / 30. 
 
 Ze hebben een duidelijke primaire kleur (donker rood) en zorgen ervoor dat deze kleur op elke pagina goed zichtbaar is. Hierdoor zullen mensen deze kleur als snel associëren met Parship.
-
-
-![](https://cdn.shortpixel.ai/client/q_glossy,ret_img,w_700/https://www.datingsite-hogeropgeleiden.nl/wp-content/uploads/2020/01/parship-website.jpg)
 
 
 ![](https://cdn.shortpixel.ai/client/q_glossy,ret_img,w_700/https://www.datingsite-hogeropgeleiden.nl/wp-content/uploads/2020/01/parship-website.jpg)
