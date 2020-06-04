@@ -10,17 +10,17 @@ Example
 `{{Dont}}`
 `{{ Do }} `
 
-`if(i<5){`
-   `console.log('Dont')`
-`}else{`
-   `console.log('Sjoerd getting mad')`
-`}`
+`if(i<5){` <br>
+   `console.log('Dont')` <br>
+`}else{` <br>
+   `console.log('Sjoerd getting mad')` <br>
+`}` <br>
 
-`if (i < 5) {`
-   `console.log('Do!')`
-`} else {`
-   `console.log('I like it!')`
-`}`
+`if (i < 5) {` <br>
+   `console.log('Do!')` <br>
+`} else {` <br>
+   `console.log('I like it!')` <br>
+`}` <br>
 
 **semicolon**
 Since ES6, there is no need to write a semicolon at the end of a javascript sentence. For my own visibility I'll remain doing that;
