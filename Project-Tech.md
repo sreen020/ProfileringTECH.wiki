@@ -67,7 +67,37 @@ Pepper zegt: "een beeld zegt meer dan 1000 woorden”, hier focussen ze ook op. 
 
 Ook hebben ze een "just coffee" knop waarmee Pepper de persoon vraagt of diegene wilt en/of kan. Zo ja, stelt Pepper zelf een locatie voor.
 
-**Design**
+**Design** <br>
 Vergeleken met de andere dating sites ziet Pepper er niet uit als een dating site. Pepper lijkt meer op een social media platform. Hierdoor zullen mensen zich sneller op hun gemak voelen en zal het stigma over internet daten verminderen.
 
 ![](https://www.datingappkiezen.nl/wp-content/uploads/2019/09/pepper.jpg)
+
+
+***
+## Parship
+Aantal leden: 1 900 000 | 223 000 per maand
+
+**Leeftijd** <br>
+30-55
+
+**Voor wie?**<br>
+Voor mensen die op zoek zijn naar iets serieus
+Als je veel keuze wilt hebben
+
+**Voordelen**<br>
+- Het grootste aanbod actieve leden
+- Ze hebben een ‘geld terug’ garantie: je krijgt je geld terug als je in 6 maanden geen date hebt gescoord
+- Het zoeken naar personen op factoren die jij belangrijk vindt is gemakkelijk
+
+**Nadelen**<br>
+- Je ontvangt veel meldingen (mails) over welke mensen je profiel hebben bezocht
+- Je moet betalen anders kan je geen berichten sturen
+
+**Wat doet Lexa erg goed?**<br>
+Lexa organiseert evenementen voor haar leden. Dit is een gemakkelijke manier om andere singles te ontmoeten in real life
+
+**Design**<br>
+Het design van Lexa vind ik erg simpel. Het lijkt wel op een school project die iemand even in elkaar heeft geflanst. Dit zou voor mij al een reden geven om een andere app te gebruiken. Ze gebruiken weinig kleur, veel grijs en wit, grote knoppen en soms te veel en soms te weinig tussen ruimte.
+
+![](https://www.datingguru.nl/wp-content/uploads/daten-met-lexa.png)
+
