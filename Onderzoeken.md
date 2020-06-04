@@ -6,7 +6,7 @@ I will use camelCase or name-dash to identify names of variables and functions. 
 **Spaces**
 When I write code I like to have spaces between operators, curly braces. 
 
-Example
+Example <br>
 `{{Dont}}`
 `{{ Do }} `
 
