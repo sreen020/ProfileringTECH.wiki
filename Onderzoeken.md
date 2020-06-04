@@ -45,7 +45,7 @@ A linter scans your code while you write it and will give you an error when you 
 **ESLint**
 ESLint is the most popular JavaScript linter, a tool that analyzes code for errors, which can include stylistic errors but also coding errors that lead to bugs. I chose to use ESLint and install a linter inside of my code editor.
 
-**Code editors**
+## Code editors
 Ik heb voorafgaand meerdere code editors uitgetest om te zien welke voor mij het fijnste werkt.
 
 1. Atom
