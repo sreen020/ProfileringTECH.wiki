@@ -100,3 +100,13 @@ Lexa organiseert evenementen voor haar leden. Dit is een gemakkelijke manier om 
 Het design van Lexa vind ik erg simpel. Het lijkt wel op een school project die iemand even in elkaar heeft geflanst. Dit zou voor mij al een reden geven om een andere app te gebruiken. Ze gebruiken weinig kleur, veel grijs en wit, grote knoppen en soms te veel en soms te weinig tussen ruimte.
 
 ![](https://www.datingguru.nl/wp-content/uploads/daten-met-lexa.png)
+
+## Recourses
+D. (2020, 9 januari). TOP 10 beste datingsites in Nederland (2020)! Geraadpleegd van https://datemeester.com/beste-datingsites/
+
+Wikipedia-bijdragers. (2020, 19 april). Parship - Wikipedia. Geraadpleegd van https://nl.wikipedia.org/wiki/Parship
+
+Pepper - De kenmerken, voordelen en nadelen op een rij. (2020). Geraadpleegd van https://www.datingsitevinden.nl/datingsite-top-5/pepper/
+
+Lexa.nl - Ontdek de voor- en nadelen en kenmerken van Lexa. (2020). Geraadpleegd van https://www.datingsitevinden.nl/datingsite-top-5/lexa/
+
