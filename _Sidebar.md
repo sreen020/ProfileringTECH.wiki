@@ -3,3 +3,4 @@
 <p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/Benchmark-onderzoek'>conceptualiseren</a></i></small></p>
 <p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/Styleguide'>Verbeelden</a></i></small></p>
 <p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/onderzoeken'>Onderzoeken</a></i></small></p>
+<p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/maken'>Maken</a></i></small></p>
