@@ -7,20 +7,20 @@ I will use camelCase or name-dash to identify names of variables and functions. 
 When I write code I like to have spaces between operators, curly braces. 
 
 Example
-{{Dont}}
-{{ Do }} 
+`{{Dont}}`
+`{{ Do }} `
 
-if(i<5){
-   console.log('Dont')
-}else{
-   console.log('Sjoerd getting mad')
-}
+`if(i<5){`
+   `console.log('Dont')`
+`}else{`
+   `console.log('Sjoerd getting mad')`
+`}`
 
-if (i < 5) {
-   console.log('Do!')
-} else {
-   console.log('I like it!')
-}
+`if (i < 5) {`
+   `console.log('Do!')`
+`} else {`
+   `console.log('I like it!')`
+`}`
 
 **semicolon**
 Since ES6, there is no need to write a semicolon at the end of a javascript sentence. For my own visibility I'll remain doing that;
