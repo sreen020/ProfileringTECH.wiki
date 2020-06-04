@@ -57,9 +57,23 @@ PHPstorm vind ik een goed programma alleen zal ik zelf niet snel gebruiken. Wann
 To be honest, i didn't really notice that much of a difference between the two lightweight editors (Atom & VS code). I do prefer Visual Studio Code because I like the interface and the intergraded terminal better. I also like that the settings screens are in JSON. The last thing what I like more about VS code then Atom is the plugin tab. It is easy to search, find and install your plugin, when using atom it is hard to find as beginner.
 Fun fact: VS code is made by Microsoft, Atom is made by Github. Github is bought by Microsoft???
 
+## Packages
+The term "package" is used to describe code that's been made publicly available. A package can contain a single file or many files of code. Generally speaking, a package helps you to add some functionality to your application. I used NPM to install my packages
+
+I will use a few packages. There could be a few more later on but these will be my fundemental packages. 
+- Nodemon (dev dependencies)
+- body-parser (Parses requests and show them as req.body)
+- cookie-parser (parses cookies and puts the cookie information on req)
+- express (web application framework)
+- express-handlebars (templating language)
+- express-session (Sessions for filtering, loggin, etc)
+- mongodb (for connection to the database)
+
 
 
 ## Recourses 
 Bellairs, R. (2019, 19 maart). What Is Lint Code? And Why Is Linting Important? Geraadpleegd van https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important#:%7E:text=Linting%20is%20the%20automated%20checking,for%20programmatic%20and%20stylistic%20errors.&text=A%20lint%20tool%20is%20a,for%20various%20programming%20languages%20today.
 
 Rubino, G. (2018, 5 maart). Prettier vs ESLint: What’s The Difference? Geraadpleegd van https://www.futurehosting.com/blog/prettier-vs-eslint-whats-the-difference/
+
+What are JavaScript packages and dependencies? (2020, 4 juni). Geraadpleegd op 4 juni 2020, van https://cleverbeagle.com/blog/articles/what-are-javascript-packages-and-dependencies
