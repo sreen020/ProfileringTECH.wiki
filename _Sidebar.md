@@ -1,4 +1,4 @@
-<p><strong>Nummer 1</strong></p>
+<p><strong>Project tech</strong></p>
 
 <p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/Benchmark-onderzoek'>Benchmark onderzoek</a></i></small></p>
 <p><small><i><a href='#'>Content</a></i></small></p>
