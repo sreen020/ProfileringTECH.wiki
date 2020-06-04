@@ -108,5 +108,7 @@ Wikipedia-bijdragers. (2020, 19 april). Parship - Wikipedia. Geraadpleegd van ht
 
 Pepper - De kenmerken, voordelen en nadelen op een rij. (2020). Geraadpleegd van https://www.datingsitevinden.nl/datingsite-top-5/pepper/
 
+De 6 Populairste en beste datingsites van Nederland en België. (2020). Geraadpleegd van http://www.tindercode.nl/beste-datingsites/
+
 Lexa.nl - Ontdek de voor- en nadelen en kenmerken van Lexa. (2020). Geraadpleegd van https://www.datingsitevinden.nl/datingsite-top-5/lexa/
 
