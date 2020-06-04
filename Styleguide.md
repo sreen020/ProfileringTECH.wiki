@@ -1,1 +1,1 @@
-Hallo
+[[wikiImages/styleguide.png]]
