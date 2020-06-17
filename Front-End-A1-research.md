@@ -8,8 +8,8 @@ The scope is when a piece of code is running, which variables have acces to it.
     `Console.log(parentScope)`<br>
 `}`<br>
 <br>
-childScope(child);<br>
-Console.log(child);<br>
+`childScope(child);`<br>
+`Console.log(child);`<br>
 
 In this example above you see two console.logs. the one within the “childScope” function can acces the parentScope variable. But the second log cannot acces the “child” var. 
 
