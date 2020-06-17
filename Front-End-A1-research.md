@@ -73,3 +73,5 @@ codeSTACKr. (2019, 21 december). JavaScript this Keyword Explained In 3 Minutes.
 Web Dev Simplified. (2019, 3 december). Learn Closures In 7 Minutes. Geraadpleegd van https://www.youtube.com/watch?v=3a0I8ICR1Vg
 
 Sandhu, S. (2020, 5 juni). What is Hoisting in JavaScript? - JavaScript In Plain English. Geraadpleegd van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
+
+LearnCode.academy. (2014, 24 juli). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4. Geraadpleegd van https://www.youtube.com/watch?v=SBwoFkRjZvE
