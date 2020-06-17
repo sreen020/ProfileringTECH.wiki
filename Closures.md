@@ -3,24 +3,24 @@ The object that is executing the current function. The “this” keyword can me
 
 If there is no other function only a:<br>
 <br>
-`console.log(this)<br>`
+`console.log(this)`<br>
 <br>
 Then this is the window object.<br>
 <br>
 If the function is part of an object (method) -> “this” reference to the object <br>
 <br>
-`Const example = {<br>`
-	`name: “Sjoerd”<br>`
-	`first() {<br>`
-	    `console.log(this);<br>`
-	`}<br>`
-`};<br>`
-`<br>`
-`Example.second = function() {<br>`
-	`console.log(this);<br>`
-`};<br>`
-`<br>`
-`example.second();<br>`
+`Const example = {`<br>
+	`name: “Sjoerd”`<br>
+	`first() {`<br>
+	    `console.log(this);`<br>
+	`}`<br>
+`};`<br>
+<br>
+`Example.second = function() {`<br>
+	`console.log(this);`<br>
+`};`<br>
+<br>
+`example.second();`<br>
 
 ## Closures
 
