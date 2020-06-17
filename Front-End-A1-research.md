@@ -1,4 +1,20 @@
 ## Scope
+The scope is when a piece of code is running, which variables have acces to it. 
+
+`Var parentScope = 1;`<br>
+<br>
+`Function childScope() {`<br>
+    `Var child = 2;`<br>
+    `Console.log(parentScope)`<br>
+`}`<br>
+<br>
+childScope(child);<br>
+Console.log(child);<br>
+
+In this example above you see two console.logs. the one within the “childScope” function can acces the parentScope variable. But the second log cannot acces the “child” var. 
+
+This is because of scope. When a variable is declared in the parent scope, the child scope have acces to the the variable. When you turn this around it does not. So when a variable is declared in the child scope, the parent scope has no acces to that variable.
+
 
 ## Context
 The object that is executing the current function. The “this” keyword can mean different things, that depends on the context.<br>
