@@ -8,4 +8,4 @@
 
 <p><strong>Front-end A1</strong></p>
 
-<p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/Benchmark-onderzoek'>Research</a></i></small></p>
+<p><small><i><a href='https://github.com/sreen020/ProfileringTECH/wiki/Front-End-A1-research'>Research</a></i></small></p>
