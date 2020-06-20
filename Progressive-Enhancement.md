@@ -14,12 +14,12 @@ Keeping this in mind, the way of writing and thinking about code in the beginnin
 **Progressive enhancement in our project**<br>
 While making our app we continuously thought about progressive enhancement. At first we needed to make our own feature work without any css and Javascript (plain HTML). When this is working we can continue to the next step, make the feature work without Javascript. At this point you'll see a big difference when it comes to design. But the working behind this all is this the same HTML form request. 
 
-Feature without CSS and Javascript:<br>
+**Feature without CSS and Javascript:**<br>
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-1.png)
 
-Feature without Javascript:<br>
+**Feature without Javascript:**<br>
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-2.png)
 
 
-Final feature (HTML, CSS & Javascript):<br>
+**Final feature (HTML, CSS & Javascript):**
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-3.png)
