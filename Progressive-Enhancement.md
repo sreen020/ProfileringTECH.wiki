@@ -17,9 +17,9 @@ While making our app we continuously thought about progressive enhancement. At f
 **Feature without CSS and Javascript:**<br>
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-1.png)
 
-**Feature without Javascript:**<br>
+**Feature without Javascript:**<br><br><br>
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-2.png)
 
 
-**Final feature (HTML, CSS & Javascript):**
+**Final feature (HTML, CSS & Javascript):**<br><br>
 ![](https://github.com/sreen020/ProfileringTECH/blob/master/wikiImages/pe-3.png)
