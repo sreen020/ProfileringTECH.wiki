@@ -80,3 +80,24 @@ function outerFunction() {
 	// Reference error: exampleB is not defined
 }
 ```
+
+**Closures**<br>
+A closure is a function having access to the parent scope, even after the parent function has closed. So basically when a function has finished executing those variables are still accessible. 
+
+```
+Function outerFunction() {
+	var a = 2;
+	var b = 3
+
+	function innerFunction() {
+		console.log(a + b)
+	};
+	setTimeout(innerFunction, 1000)
+};
+
+outerFunction();
+```
+
+So when the outerFunction(); is being called the outerFunction starts running. Because of the setTimeout the innerFunction starts 1 second later. The setTimout function callback to the innerFunction and still has acces to the parent scope. This means that when the innerFunction is starting, the outerFunction is done executing. 
+
+Even if the outerFunction is done executing, the innerFunction is still able to have acces to the variables of the outerFunction.
