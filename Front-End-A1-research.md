@@ -81,7 +81,7 @@ function outerFunction() {
 }
 ```
 
-**Closures**<br>
+## Closures <br>
 A closure is a function having access to the parent scope, even after the parent function has closed. So basically when a function has finished executing those variables are still accessible. 
 
 ```
