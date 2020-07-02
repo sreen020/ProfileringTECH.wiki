@@ -1,77 +1,82 @@
 ## Scope
-The scope is when a piece of code is running, which variables have acces to it. 
+Scope is the area where variables can get accessed. There are three kind of scopes:
+Global scope
+Local scope
+Lexical scope
 
-`Var parentScope = 1;`<br>
-<br>
-`Function childScope() {`<br>
-    `Var child = 2;`<br>
-    `Console.log(parentScope)`<br>
-`}`<br>
-<br>
-`childScope(child);`<br>
-`Console.log(child);`<br>
+**Global scope** <br>
+The name speaks for itself, the value of a global scope can be accessed from everywhere. These variables are declared outside functions or statements. 
 
-In this example above you see two console.logs. the one within the “childScope” function can acces the parentScope variable. But the second log cannot acces the “child” var. 
+```
+let global = “globalScope”
 
-This is because of scope. When a variable is declared in the parent scope, the child scope have acces to the the variable. When you turn this around it does not. So when a variable is declared in the child scope, the parent scope has no acces to that variable.
+function example() {
+	console.log(global);
+};
 
+```
+outcome: globalScope
 
-## Context
-The object that is executing the current function. The “this” keyword can mean different things, that depends on the context.<br>
+In the example above you can see that the global variable can be accessed within de function “example”. In this case we used let to declare a variable. What can we do with var?
 
-If there is no other function only a:<br>
-<br>
-`console.log(this)`<br>
-<br>
-Then this is the window object.<br>
-<br>
-If the function is part of an object (method) -> “this” reference to the object <br>
-<br>
-`Const example = {`<br>
-	`name: “Sjoerd”`<br>
-	`first() {`<br>
-	    `console.log(this);`<br>
-	`}`<br>
-`};`<br>
-<br>
-`Example.second = function() {`<br>
-	`console.log(this);`<br>
-`};`<br>
-<br>
-`example.second();`<br>
+```
+if ( example == true ) {
+	var a = “A”
+	let b = “B”
+}
 
-## Closures
+Console.log(a)
+Console.log(b)
 
-A closure always have functions, they are called the inner function and the outer function. This inner function always have acces to the functions declared in the parent function (outer function). 
+// A
+// Reference error: b is not defined
+```
+When using var, the variable can be accessed from within a statement into the global scope
 
-`const url = ‘test-url’`<br>
-<br>
-`Function outerFunction(url) {`<br>
-   `fetch(url).then(() => {`<br>
-	`console.log(url)`<br>
-   `})`<br>
-`}`<br>
+**Local scope** <br>
+When a variable is declared within a function, it can only be accessed from within the function. So not like the examples above.
 
-When you have a function defined inside an other function like the fetch is this example. Then this function has access to the variables and scope of the outer function even if the outer function is done executing and those variables are no longer accessible outside that function
+```
+function example() {
+	var a = “A”
+	let b = “B” 
 
-## Hoisting
+	console.log(a)
+	console.log(b)
 
-When javascript compiles al the code, the variables like: var or const will be placed to the top of the project or to the top of the global scope. This depends on which moment the variable is declared.
+	// A
+	// B
+}
 
-`Console.log(myName)`
-`var myName = “Sjoerd”`
+console.log(a)
+console.log(b)
 
-`Result: Undefined`
+// Reference error: a is not defined
+// Reference error: b is not defined
+
+```
+
+You can see in this example that the first 2 console.logs are getting accessed. They are declared inside the function. The other 2 are not defined because the variable a and b have a local scope.
 
 
-Like you see in the example above, the variables will be transferred to the top of the code when the Javascript is being compiled. The key thing to know is that the only thing that is being transferred is the declaration of the variable and not the values. Javascript reserved room / space for the values. That is the reason why the example above turnout undefined
+**Lexical scope** <br>
+There are exceptions to the rule above… When you write a function in a function you deal with the lexical scope. So there are 2 functions, the outer function and the inner function. The inner function still have a local scope. But the outer function has acces to the inner function just like a global scope. But outside the outer function you can not have acces to the variables of the function. So this is called the lexical scope.
 
+```
+function outerFunction() {
+	let exampleA = “lexical scope”
 
-## Recourses
-codeSTACKr. (2019, 21 december). JavaScript this Keyword Explained In 3 Minutes. Geraadpleegd van https://www.youtube.com/watch?v=Pi3QC_fVaD0
+	function innerFunction() {
+		let exampleB = “local scope”
 
-Web Dev Simplified. (2019, 3 december). Learn Closures In 7 Minutes. Geraadpleegd van https://www.youtube.com/watch?v=3a0I8ICR1Vg
+		console.log(exampleA)
+		console.log(exampleB)
 
-Sandhu, S. (2020, 5 juni). What is Hoisting in JavaScript? - JavaScript In Plain English. Geraadpleegd van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
-
-LearnCode.academy. (2014, 24 juli). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4. Geraadpleegd van https://www.youtube.com/watch?v=SBwoFkRjZvE
+		// lexical scope
+		// local scope
+	}
+	
+	console.log(exampleB)
+	// Reference error: exampleB is not defined
+}
+```
