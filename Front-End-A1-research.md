@@ -101,3 +101,25 @@ outerFunction();
 So when the outerFunction(); is being called the outerFunction starts running. Because of the setTimeout the innerFunction starts 1 second later. The setTimout function callback to the innerFunction and still has acces to the parent scope. This means that when the innerFunction is starting, the outerFunction is done executing. 
 
 Even if the outerFunction is done executing, the innerFunction is still able to have acces to the variables of the outerFunction.
+
+## Context
+
+In javascript you have a “this” property. The value of this can be refer to a variable in the same scope.
+
+There are 2 types of context:
+- creation phrase 
+- Execution phase
+
+**Creation phase** <br>
+When the code is being called / executed for the first time it will make a global execution phase. When this is being called there are several stept happening.
+
+A global object is created = Activation object is a special object in JS which contain all the variables, function arguments and inner functions declaration information
+Creates the scope chain = initialize a list of all variables objects that are declared inside the current function
+Determines the value of this = the JS engine initialize the value of this.
+
+**Execution phase**<br>
+In the execution phase javascript will scan through from top to bottom. The variables getting updaeted with the values and functions get executed. The javascript will look different after this phase:
+
+The execution phase is running, every time a function is being executed. Unlike the creation phase, the execution phase will create an argument object which reference to all the parameters. After this, the parameters of this function are still undefined.
+
+After this step the functions are being called one at the time in the execution context stack. When a function is called here, the parameters will receive their value. After this step the function is completely executed and the engine moves on to the next function.
