@@ -123,3 +123,70 @@ In the execution phase javascript will scan through from top to bottom. The vari
 The execution phase is running, every time a function is being executed. Unlike the creation phase, the execution phase will create an argument object which reference to all the parameters. After this, the parameters of this function are still undefined.
 
 After this step the functions are being called one at the time in the execution context stack. When a function is called here, the parameters will receive their value. After this step the function is completely executed and the engine moves on to the next function.
+
+## Hoisting
+You may have heared that JavaScript places all variable and function declarations to the top when the JavaScript is being compiled. There is actually a lot more going on…
+
+When a webpage is being loaded, space will be reserved for the values of variables and functions. Later on these empty variables will be filled. Not all code get hoisted, here some examples of code that does.
+
+```
+- let test;
+- function testFunc() {
+```
+
+And here some examples of code that does not get hoisted:
+```
+
+- console.log(test)
+- test = “This is a test”;
+- testFunc();
+
+```
+
+The code you write will look different after hoisted. Before hoisting your code wille look like this:
+
+```
+Console.log(test);
+Var test = “TestVar”;
+```
+
+After hoisting your code will look like this:
+
+```
+var test;
+console.log(test);
+test = “TestVar”;
+```
+
+When I was doing my research on Javascript I came across this example:
+
+```
+Const test = function() {
+```
+
+I didn’t understand what the reason for the const was, I thought maybe his own code standarts, maybe for readability. But turns out when u declare a function with a variable, that function will not get hoisted.
+
+But how can we use hoisting? Because the declaration of the function/variable is being transferred to the top, you are able to call/invoke these functions before they are declared in your code.
+
+```
+testFunc();
+secondTestFunc();
+
+Function testFunc() {
+	console.log(“this function is working”)
+}
+
+const secondTestFunc = function() {
+	console.log(“This will return reference error”)
+}
+```
+
+(function, var, let and const are hoisted in JavaScript, while the var declarations are initialized with undefined, but let and const declarations remain uninitialized.
+
+This means you can’t access the variable before the value at the place it was declared in the code. This is what we call “Temporal Dead Zone”.
+
+```
+let a;
+console.log(a); // outputs undefined
+a = 1;
+```
